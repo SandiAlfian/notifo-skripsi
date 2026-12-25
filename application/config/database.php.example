@@ -1,0 +1,63 @@
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+
+/*
+|--------------------------------------------------------------------------
+| DATABASE CONNECTIVITY SETTINGS (TEMPLATE)
+|--------------------------------------------------------------------------
+|
+| Salin file ini menjadi "database.php" lalu isi kredensial milikmu:
+|
+|     cp database.php.example database.php
+|
+| File "database.php" asli TIDAK akan di-push ke GitHub (lihat .gitignore),
+| sehingga password database tetap aman.
+|
+*/
+
+$active_group = 'local';
+$query_builder = TRUE;
+
+$db['local'] = array(
+	'dsn'	=> '',
+	'hostname' => 'localhost',
+	'username' => 'root',
+	'password' => '',
+	'database' => 'notifo',
+	'dbdriver' => 'mysqli',
+	'dbprefix' => 'notifo_',
+	'pconnect' => FALSE,
+	'db_debug' => (ENVIRONMENT !== 'production'),
+	'cache_on' => FALSE,
+	'cachedir' => '',
+	'char_set' => 'utf8',
+	'dbcollat' => 'utf8_general_ci',
+	'swap_pre' => '',
+	'encrypt' => FALSE,
+	'compress' => FALSE,
+	'stricton' => FALSE,
+	'failover' => array(),
+	'save_queries' => TRUE
+);
+
+$db['default'] = array(
+	'dsn'	=> '',
+	'hostname' => 'localhost',
+	'username' => 'YOUR_DB_USERNAME',
+	'password' => 'YOUR_DB_PASSWORD',
+	'database' => 'YOUR_DB_NAME',
+	'dbdriver' => 'mysqli',
+	'dbprefix' => 'YOUR_TABLE_PREFIX',
+	'pconnect' => FALSE,
+	'db_debug' => (ENVIRONMENT !== 'production'),
+	'cache_on' => FALSE,
+	'cachedir' => '',
+	'char_set' => 'utf8',
+	'dbcollat' => 'utf8_general_ci',
+	'swap_pre' => '',
+	'encrypt' => FALSE,
+	'compress' => FALSE,
+	'stricton' => FALSE,
+	'failover' => array(),
+	'save_queries' => TRUE
+);

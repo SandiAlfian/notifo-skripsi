@@ -1,0 +1,47 @@
+# =============================================
+# .gitignore - Notifo (CodeIgniter 3 / XAMPP)
+# =============================================
+
+# --- Kredensial & file private ---
+application/config/database.php
+.env
+
+# --- Database dump (berisi data) ---
+notifo.sql
+*.sql.gz
+
+# --- Session pengguna ---
+application/_ci_sessions/
+
+# --- Log aplikasi ---
+application/logs/*
+!application/logs/index.html
+
+# --- Cache ---
+application/cache/*
+!application/cache/index.html
+
+# --- File upload pengguna (laporan, foto, dll) ---
+uploads/
+upload/
+
+# --- File instalasi / arsip ---
+*.zip
+*.rar
+*.tar
+*.tar.gz
+*.7z
+
+# --- Tools eksternal ---
+ngrok.exe
+*.log
+
+# --- OS & editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

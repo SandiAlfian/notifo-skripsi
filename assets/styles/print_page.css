@@ -1,0 +1,145 @@
+body {
+  margin: 5px;
+  padding: 5px;
+  background-color: #fff;
+  font-size: 11px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.judul {
+  padding-top: 10px;
+}
+
+.title h2,
+.title h3,
+.title p {
+  margin: 0;
+  padding: 0;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.keterangan h4{
+  margin: 0;
+  padding: 0;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.keterangan{
+  margin-bottom: 20px;
+}
+
+@page {
+  size: A4 landscape !important;
+}
+
+@media print {
+  body {
+    margin: 0px;
+    padding: 0px;
+  }
+
+  caption {
+    display: none !important;
+  }
+
+  .panel {
+    display: none !important;
+  }
+
+  table.print {
+    width: 100% !important;
+    margin: 0px !important;
+    padding: 0px !important;
+    font-size: 10px !important;
+  }
+
+  thead {
+    display: table-header-group !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+}
+
+h2 {
+  margin: 0px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+h5 {
+  margin: 0px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+table.print {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 8px;
+}
+
+table.print th {
+  background-color: #15db81;
+  color: white;
+  text-align: center;
+}
+
+table.print thead tr th {
+  text-align: left;
+  vertical-align: middle;
+  border: 1px solid #000;
+  padding: 4px;
+  font-size: 10px;
+}
+
+table.print tfoot tr th {
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid #000;
+  padding: 4px;
+}
+
+table.print tr td {
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid #000;
+  padding: 4px;
+}
+
+caption {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.num {
+  mso-number-format: General;
+}
+
+.text {
+  mso-number-format: "\@";
+  /*force text*/
+}
+
+.left {
+  text-align: left !important;
+}
+
+.right {
+  text-align: right !important;
+}
+
+.center {
+  text-align: center !important;
+}
+
+p {
+  padding: 0px !important;
+  margin: 0px !important;
+}
